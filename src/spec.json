@@ -1,0 +1,283 @@
+{
+  "title": "Catalogo corsi di formazione interna",
+  "description": "Consulta l’offerta formativa, verifica date e posti disponibili e registra le iscrizioni ai corsi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "corsi-disponibili",
+      "title": "Corsi disponibili",
+      "description": "Catalogo dei corsi in programma, con docenti e capienza aggiornata.",
+      "metrics": [
+        {
+          "label": "Corsi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "42"
+        },
+        {
+          "label": "Corsi in aula",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili",
+        "Modalità"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/05/2026",
+          "6",
+          "Aula"
+        ],
+        [
+          "Strumenti per i dati",
+          "Competenze digitali",
+          "Vela Neri",
+          "13/05/2026",
+          "4",
+          "Online"
+        ],
+        [
+          "Accoglienza e ascolto",
+          "Servizi",
+          "Nubi Sarti",
+          "14/05/2026",
+          "8",
+          "Aula"
+        ],
+        [
+          "Organizzare i progetti",
+          "Gestione",
+          "Timo Lari",
+          "15/05/2026",
+          "3",
+          "Aula"
+        ],
+        [
+          "Sicurezza degli archivi",
+          "Competenze digitali",
+          "Lira Vento",
+          "18/05/2026",
+          "7",
+          "Online"
+        ],
+        [
+          "Comunicare in gruppo",
+          "Comunicazione",
+          "Lumo Riva",
+          "19/05/2026",
+          "5",
+          "Aula"
+        ],
+        [
+          "Pianificazione del lavoro",
+          "Gestione",
+          "Vela Neri",
+          "20/05/2026",
+          "2",
+          "Online"
+        ],
+        [
+          "Servizi accessibili",
+          "Servizi",
+          "Nubi Sarti",
+          "21/05/2026",
+          "7",
+          "Aula"
+        ]
+      ],
+      "form": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili",
+        "Modalità"
+      ]
+    },
+    {
+      "id": "schede-corso",
+      "title": "Schede corso",
+      "description": "Dettagli didattici e organizzativi dei corsi del catalogo.",
+      "metrics": [
+        {
+          "label": "Durata media",
+          "value": "4 ore"
+        },
+        {
+          "label": "Categorie attive",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Durata",
+        "Obiettivo"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "3 ore",
+          "Preparare testi semplici e leggibili"
+        ],
+        [
+          "Strumenti per i dati",
+          "Competenze digitali",
+          "Vela Neri",
+          "5 ore",
+          "Organizzare e interpretare dati"
+        ],
+        [
+          "Accoglienza e ascolto",
+          "Servizi",
+          "Nubi Sarti",
+          "4 ore",
+          "Gestire richieste con attenzione"
+        ],
+        [
+          "Organizzare i progetti",
+          "Gestione",
+          "Timo Lari",
+          "6 ore",
+          "Pianificare attività e responsabilità"
+        ],
+        [
+          "Sicurezza degli archivi",
+          "Competenze digitali",
+          "Lira Vento",
+          "3 ore",
+          "Applicare buone pratiche documentali"
+        ],
+        [
+          "Comunicare in gruppo",
+          "Comunicazione",
+          "Lumo Riva",
+          "4 ore",
+          "Rendere efficaci gli scambi di lavoro"
+        ],
+        [
+          "Pianificazione del lavoro",
+          "Gestione",
+          "Vela Neri",
+          "3 ore",
+          "Definire priorità e tempi sostenibili"
+        ],
+        [
+          "Servizi accessibili",
+          "Servizi",
+          "Nubi Sarti",
+          "5 ore",
+          "Progettare attività inclusive"
+        ]
+      ],
+      "form": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Durata",
+        "Obiettivo"
+      ]
+    },
+    {
+      "id": "iscrizioni-corsi",
+      "title": "Iscrizioni ai corsi",
+      "description": "Elenco delle iscrizioni ricevute e dei posti assegnati ai corsi in programma.",
+      "metrics": [
+        {
+          "label": "Iscrizioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Partecipante",
+        "Data iscrizione",
+        "Stato",
+        "Posto assegnato"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Riva Lumo",
+          "04/05/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Strumenti per i dati",
+          "Neri Vela",
+          "04/05/2026",
+          "In attesa",
+          "No"
+        ],
+        [
+          "Accoglienza e ascolto",
+          "Sarti Nubi",
+          "05/05/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Organizzare i progetti",
+          "Lari Timo",
+          "05/05/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Sicurezza degli archivi",
+          "Vento Lira",
+          "06/05/2026",
+          "In attesa",
+          "No"
+        ],
+        [
+          "Comunicare in gruppo",
+          "Riva Timo",
+          "06/05/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Pianificazione del lavoro",
+          "Neri Lumo",
+          "07/05/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Servizi accessibili",
+          "Sarti Vela",
+          "07/05/2026",
+          "Confermata",
+          "Sì"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Partecipante",
+        "Data iscrizione",
+        "Stato",
+        "Posto assegnato"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
